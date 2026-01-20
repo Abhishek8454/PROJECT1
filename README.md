@@ -1,1 +1,2 @@
-# PROJECT1
+BUS_Traveller
+Bus Traveller Project is a web-based application developed using .NET Core (MVC) and SQL Server to manage and analyze bus travel and passenger information. The project handles core functionalities such as traveller registration, route details, ticket booking, and journey records. A structured database is designed in SQL to store and retrieve travel-related data efficiently. The MVC architecture is used to maintain clean separation between business logic, user interface, and data access. This project demonstrates practical skills in backend development, database design, CRUD operations, and building scalable web applications using .NET Core and SQL.
